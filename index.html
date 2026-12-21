@@ -1,0 +1,173 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>随学播放器 · 官方发布页 (v1.0.0)</title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --bg: #f6faf7;
+      --card: #ffffff;
+      --text: #1b2c3b;
+      --muted: #5c7080;
+      --accent: #2f9a62;
+      --accent-hover: #247d4e;
+      --border: #d9e6dd;
+    }
+    @media (prefers-color-scheme: dark) {
+      :root {
+        --bg: #0f1714;
+        --card: #16221d;
+        --text: #e9f3ec;
+        --muted: #9bb1a3;
+        --accent: #3fb877;
+        --accent-hover: #2f9a62;
+        --border: #25382f;
+      }
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.6;
+    }
+    main { max-width: 960px; margin: 0 auto; padding: 48px 20px 72px; }
+    header { margin-bottom: 32px; }
+    h1 { margin: 0 0 8px; font-size: 32px; }
+    .subtitle { color: var(--muted); margin: 0 0 16px; }
+    .pill-row { display: flex; flex-wrap: wrap; gap: 10px; }
+    .pill {
+      display: inline-flex; align-items: center; padding: 6px 12px;
+      border-radius: 999px; border: 1px solid var(--border);
+      background: var(--card); font-size: 13px; color: var(--text); text-decoration: none;
+    }
+    .notes {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 18px 20px; margin-bottom: 28px;
+    }
+    .grid {
+      display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+      gap: 16px;
+    }
+    .card {
+      background: var(--card); border: 1px solid var(--border);
+      border-radius: 14px; padding: 20px; display: flex; flex-direction: column; gap: 10px;
+    }
+    .card-head { display: flex; justify-content: space-between; align-items: center; gap: 8px; }
+    .card h2 { margin: 0; font-size: 18px; }
+    .tag {
+      font-size: 12px; padding: 2px 8px; border-radius: 999px;
+      background: color-mix(in srgb, var(--accent) 16%, transparent); color: var(--accent);
+      font-weight: 600;
+    }
+    .meta { margin: 0; font-size: 13px; color: var(--muted); word-break: break-all; }
+    .sha { font-size: 11px; color: var(--muted); word-break: break-all; }
+    .btn {
+      margin-top: auto; display: inline-block; text-align: center;
+      padding: 10px 14px; border-radius: 10px; background: var(--accent);
+      color: #fff; text-decoration: none; font-weight: 600; font-size: 14px;
+    }
+    .btn:hover { background: var(--accent-hover); }
+    .btn-secondary {
+      background: transparent;
+      color: var(--text);
+      border: 1px solid var(--border);
+    }
+    .btn-secondary:hover {
+      background: color-mix(in srgb, var(--accent) 10%, transparent);
+    }
+    footer { margin-top: 40px; font-size: 13px; color: var(--muted); }
+    code { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace; font-size: 12px; }
+  </style>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>随学播放器 · 官方发布下载页</h1>
+      <p class="subtitle">当前最新版本：<strong>v1.0.0</strong> · 发布时间：2026-12-21T06:03:06.692Z</p>
+      <div class="pill-row">
+        <a class="pill" href="https://github.com/ericll2024/moodplayer-releases/releases/latest" target="_blank" rel="noopener">GitHub Releases 发布页</a>
+        <a class="pill" href="latest.json" target="_blank" rel="noopener">latest.json 升级清单</a>
+        <a class="pill" href="SHA256SUMS.txt" target="_blank" rel="noopener">SHA-256 校验</a>
+        <a class="pill" href="https://github.com/ericll2024/moodplayer-releases" target="_blank" rel="noopener">发布仓库</a>
+      </div>
+    </header>
+
+    <section class="notes">
+      <strong>版本说明</strong>
+      <p style="margin: 8px 0 0;">随学播放器 v1.0.0 首发版本：包含独立公开升级检查发布页，以及 macOS、Android 可直接安装的执行包。</p>
+    </section>
+
+    <section class="grid">
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Windows (x64)</h2>
+          <span class="tag">发布说明</span>
+        </div>
+        <p class="meta">MoodPlayer-Windows-x64.zip（待构建上传）</p>
+        
+        <a class="btn btn-secondary" href="https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0" target="_blank" rel="noopener">打开发布页</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>macOS (Apple Silicon)</h2>
+          <span class="tag">v1.0.0</span>
+        </div>
+        <p class="meta">MoodPlayer-macOS-arm64.zip · 919.8 KB</p>
+        <div class="sha">SHA-256: <code>678ae9d699cce3590a1ac20a700c824aff9f811af5f55e35a4c6b595f140b5ae</code></div>
+        <a class="btn" href="https://github.com/ericll2024/moodplayer-releases/releases/download/v1.0.0/MoodPlayer-macOS-arm64.zip" target="_blank" rel="noopener">直接下载</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>Android (APK)</h2>
+          <span class="tag">v1.0.0</span>
+        </div>
+        <p class="meta">MoodPlayer-Android.apk · 10.60 MB</p>
+        <div class="sha">SHA-256: <code>1e06b7844c45877d41e020832769d9b6c270fadb0aa87ed990a872fd01caa707</code></div>
+        <a class="btn" href="https://github.com/ericll2024/moodplayer-releases/releases/download/v1.0.0/MoodPlayer-Android.apk" target="_blank" rel="noopener">直接下载</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>iOS</h2>
+          <span class="tag">发布说明</span>
+        </div>
+        <p class="meta">需通过平台工具签名构建</p>
+        
+        <a class="btn btn-secondary" href="https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0" target="_blank" rel="noopener">打开发布页</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>HarmonyOS 手机端</h2>
+          <span class="tag">发布说明</span>
+        </div>
+        <p class="meta">需通过平台工具签名构建</p>
+        
+        <a class="btn btn-secondary" href="https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0" target="_blank" rel="noopener">打开发布页</a>
+      </article>
+
+      <article class="card">
+        <div class="card-head">
+          <h2>HarmonyOS 电脑端</h2>
+          <span class="tag">发布说明</span>
+        </div>
+        <p class="meta">需通过平台工具签名构建</p>
+        
+        <a class="btn btn-secondary" href="https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0" target="_blank" rel="noopener">打开发布页</a>
+      </article>
+    </section>
+
+    <footer>
+      <p>应用内升级检查端点：<code>https://github.com/ericll2024/moodplayer-releases/releases/latest/download/latest.json</code></p>
+      <p>备用 API 端点：<code>https://api.github.com/repos/ericll2024/moodplayer-releases/releases/latest</code></p>
+    </footer>
+  </main>
+</body>
+</html>

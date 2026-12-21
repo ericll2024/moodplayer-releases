@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "repository": "ericll2024/moodplayer-releases",
+  "version": "1.0.0",
+  "tag": "v1.0.0",
+  "publishedAt": "2026-12-21T06:03:06.692Z",
+  "releasePageUrl": "https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0",
+  "latestReleaseUrl": "https://github.com/ericll2024/moodplayer-releases/releases/latest",
+  "pagesUrl": "https://ericll2024.github.io/moodplayer-releases/",
+  "notes": "随学播放器 v1.0.0 首发版本：包含独立公开升级检查发布页，以及 macOS、Android 可直接安装的执行包。",
+  "platforms": {
+    "windows": {
+      "label": "Windows (x64)",
+      "version": "1.0.0",
+      "assetName": "MoodPlayer-Windows-x64.zip",
+      "packaging": "zip-portable",
+      "available": false,
+      "sizeBytes": 0,
+      "sha256": "",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0"
+    },
+    "macos": {
+      "label": "macOS (Apple Silicon)",
+      "version": "1.0.0",
+      "assetName": "MoodPlayer-macOS-arm64.zip",
+      "packaging": "app-zip",
+      "available": true,
+      "sizeBytes": 941870,
+      "sha256": "678ae9d699cce3590a1ac20a700c824aff9f811af5f55e35a4c6b595f140b5ae",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/download/v1.0.0/MoodPlayer-macOS-arm64.zip"
+    },
+    "android": {
+      "label": "Android (APK)",
+      "version": "1.0.0",
+      "assetName": "MoodPlayer-Android.apk",
+      "packaging": "apk",
+      "available": true,
+      "sizeBytes": 11117720,
+      "sha256": "1e06b7844c45877d41e020832769d9b6c270fadb0aa87ed990a872fd01caa707",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/download/v1.0.0/MoodPlayer-Android.apk"
+    },
+    "ios": {
+      "label": "iOS",
+      "version": "1.0.0",
+      "assetName": "",
+      "packaging": "source-or-store",
+      "available": false,
+      "sizeBytes": 0,
+      "sha256": "",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0"
+    },
+    "harmony": {
+      "label": "HarmonyOS 手机端",
+      "version": "1.0.0",
+      "assetName": "",
+      "packaging": "hap-deveco",
+      "available": false,
+      "sizeBytes": 0,
+      "sha256": "",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0"
+    },
+    "harmonyos": {
+      "label": "HarmonyOS 电脑端",
+      "version": "1.0.0",
+      "assetName": "",
+      "packaging": "hap-deveco",
+      "available": false,
+      "sizeBytes": 0,
+      "sha256": "",
+      "downloadUrl": "https://github.com/ericll2024/moodplayer-releases/releases/tag/v1.0.0"
+    }
+  }
+}

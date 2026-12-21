@@ -1,0 +1,2 @@
+678ae9d699cce3590a1ac20a700c824aff9f811af5f55e35a4c6b595f140b5ae  MoodPlayer-macOS-arm64.zip
+1e06b7844c45877d41e020832769d9b6c270fadb0aa87ed990a872fd01caa707  MoodPlayer-Android.apk
